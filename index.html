@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omer Rehman · The Diary of a Researcher</title>
+  <meta name="description" content="Omer Rehman, PhD candidate and researcher at UNC Charlotte. Research on autonomous systems, sensor fusion, digital twins and optimization for renewable-powered transportation, with projects you can open in a browser, and a CV.">
+  <meta name="theme-color" content="#f5f1e8">
+  <script>
+    // Apply the saved (or system) theme before the page draws, so it never flashes.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="canonical" href="https://balo-97.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://balo-97.github.io/">
+  <meta property="og:title" content="The Diary of a Researcher · Omer Rehman">
+  <meta property="og:description" content="My research spans autonomous systems, sensor fusion, digital twins, and optimization for renewable-powered transportation.">
+  <meta property="og:image" content="https://balo-97.github.io/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">Omer Rehman</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="https://github.com/Balo-97">GitHub <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch between light and dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.35 5.35l1.4 1.4M17.25 17.25l1.4 1.4M5.35 18.65l1.4-1.4M17.25 6.75l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow">Omer Rehman</p>
+      <h1 id="hero-title">The Diary of a Researcher</h1>
+      <p class="lede">My research spans autonomous systems, sensor fusion, digital twins, and optimization for renewable-powered transportation.</p>
+      <p class="actions">
+        <a class="button primary" href="#work">See the work <span aria-hidden="true">↓</span></a>
+        <a class="button" href="cv.html">Read my CV <span aria-hidden="true">→</span></a>
+      </p>
+
+      <div class="ruler" aria-hidden="true">
+        <p class="label">Time since the Big Bang, on a logarithmic ruler</p>
+        <div class="ruler-scale">
+          <svg viewBox="0 0 1000 18" preserveAspectRatio="none" focusable="false">
+            <path d="M0 .5H1000M0.0 0V16M16.5 0V6M33.0 0V6M49.5 0V11M66.0 0V6M82.5 0V6M98.9 0V6M115.4 0V6M131.9 0V6M148.4 0V6M164.9 0V6M181.4 0V6M197.9 0V6M214.4 0V11M230.9 0V6M247.4 0V6M263.9 0V6M280.3 0V6M296.8 0V6M313.3 0V6M329.8 0V6M346.3 0V6M362.8 0V6M379.3 0V11M395.8 0V6M412.3 0V6M428.8 0V6M445.3 0V6M461.7 0V6M478.2 0V6M494.7 0V6M511.2 0V6M527.7 0V6M544.2 0V11M560.7 0V6M577.2 0V6M593.7 0V6M610.2 0V6M626.7 0V6M643.2 0V6M659.6 0V6M676.1 0V6M692.6 0V6M709.1 0V11M725.6 0V6M742.1 0V6M758.6 0V6M775.1 0V6M791.6 0V6M808.1 0V6M824.6 0V6M841.0 0V6M857.5 0V6M874.0 0V11M890.5 0V6M907.0 0V6M923.5 0V6M940.0 0V6M956.5 0V6M973.0 0V6M989.5 0V6M1000 0V16"/>
+          </svg>
+          <span class="ruler-now"></span>
+        </div>
+        <div class="ruler-labels">
+          <span style="--x: 0%">10⁻⁴³ s</span>
+          <span style="--x: 70.91%">1 second</span>
+          <span class="optional" style="--x: 83.28%">1 year</span>
+          <span>Now</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="work-title">Selected work</h2>
+        </header>
+
+        <article class="exhibit" aria-labelledby="campus-title">
+          <a class="exhibit-media" href="https://balo-97.github.io/campus-live-3d/" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/campus-live-3d.jpg" width="1200" height="750" alt="" loading="lazy">
+          </a>
+          <div>
+            <p class="exhibit-no">Digital twin</p>
+            <h3 id="campus-title"><a href="https://balo-97.github.io/campus-live-3d/">Campus Live 3D</a></h3>
+            <p>An explorable 3D digital twin concept of the UNC Charlotte campus, rebuilt from county LiDAR and OpenStreetMap: 835 buildings, 21,331 trees, the terrain and the creeks. Live buses, creek gauges and weather feed into it, the sun and shadows follow the clock, and what-if simulations play out a game day, a flood and a rush hour. It is the web companion of a larger Charlotte twin in Unreal Engine.</p>
+            <p class="actions">
+              <a class="button primary" href="https://balo-97.github.io/campus-live-3d/">Open the twin <span aria-hidden="true">↗</span></a>
+              <a class="button" href="https://balo-97.github.io/campus-live-3d/docs/Defining%20a%20Smart%20City.pdf">Define a Smart City <span aria-hidden="true">↗</span></a>
+              <a class="button" href="https://github.com/Balo-97/campus-live-3d">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exhibit" aria-labelledby="vr-title">
+          <a class="exhibit-media" href="https://balo-97.github.io/hallways-of-time/vr/" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/hallways-of-time.jpg" width="1200" height="750" alt="" loading="lazy">
+          </a>
+          <div>
+            <p class="exhibit-no">VR museum</p>
+            <h3 id="vr-title"><a href="https://balo-97.github.io/hallways-of-time/vr/">The Hallways of Time</a></h3>
+            <p>A museum of the history of the universe that you can walk through. Begin at first light and follow 495 moments through three grand halls: the cosmos, the living Earth, and a hall where a giant globe turns beneath 300,000 years of human history. Explore it on a computer, or open it in the Meta Quest browser and walk it in VR.</p>
+            <p class="actions">
+              <a class="button primary" href="https://balo-97.github.io/hallways-of-time/vr/">Enter the museum <span aria-hidden="true">↗</span></a>
+              <a class="button" href="https://github.com/Balo-97/hallways-of-time">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exhibit" aria-labelledby="ari-title">
+          <a class="exhibit-media" href="https://balo-97.github.io/AI-Readiness-Index-APH-Studio/" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/ari-studio.jpg" width="1200" height="750" alt="" loading="lazy">
+          </a>
+          <div>
+            <p class="exhibit-no">Research tool · ARI Studio</p>
+            <h3 id="ari-title"><a href="https://balo-97.github.io/AI-Readiness-Index-APH-Studio/">Local AI Readiness Index</a></h3>
+            <p>How ready is each neighbourhood for AI? A panel of local experts weighs what matters using the Analytic Hierarchy Process, and the studio scores every census tract or county on Engagement Opportunity and Adoption Potential, with maps, spatial clusters and a sensitivity analysis. Tested on Charlotte and Mecklenburg County, North Carolina.</p>
+            <p class="actions">
+              <a class="button primary" href="https://balo-97.github.io/AI-Readiness-Index-APH-Studio/">Project site <span aria-hidden="true">↗</span></a>
+              <a class="button" href="https://balo-97.github.io/AI-Readiness-Index-APH-Studio/ARI_Studio.html">Open the studio <span aria-hidden="true">↗</span></a>
+              <a class="button" href="https://github.com/Balo-97/AI-Readiness-Index-APH-Studio">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exhibit" aria-labelledby="axelrod-title">
+          <a class="exhibit-media" href="https://balo-97.github.io/axelrodIPD-tournament-lab/" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/axelrod-lab.jpg" width="1200" height="750" alt="" loading="lazy">
+          </a>
+          <div>
+            <p class="exhibit-no">Game theory · Reinforcement learning agents</p>
+            <h3 id="axelrod-title"><a href="https://balo-97.github.io/axelrodIPD-tournament-lab/">Axelrod's IPD Lab</a></h3>
+            <p>Axelrod's second iterated Prisoner's Dilemma (IPD) tournament, recreated in the browser. Run the round robin with up to 50 strategies, watch any match move by move, and pit two reinforcement-learning agents against the field: a Q-learning agent, and a PPO agent that won all 60 of its test tournaments. The strategies are ported line by line from the Python axelrod library, so the same seed gives the same moves.</p>
+            <p class="actions">
+              <a class="button primary" href="https://balo-97.github.io/axelrodIPD-tournament-lab/">Open the lab <span aria-hidden="true">↗</span></a>
+              <a class="button" href="https://balo-97.github.io/axelrodIPD-tournament-lab/guide.html">How it works <span aria-hidden="true">↗</span></a>
+              <a class="button" href="https://github.com/Balo-97/axelrodIPD-tournament-lab">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exhibit" aria-labelledby="map-title">
+          <a class="exhibit-media" href="https://balo-97.github.io/hallways-of-time/" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/map-of-time.jpg" width="1200" height="750" alt="" loading="lazy">
+          </a>
+          <div>
+            <p class="exhibit-no">Interactive timeline</p>
+            <h3 id="map-title"><a href="https://balo-97.github.io/hallways-of-time/">A Map of Time</a></h3>
+            <p>All 13.8 billion years on one page, drawn to a logarithmic ruler so that the universe's first second gets more room than the billions of years that follow. Three nested scales, cosmic, biological and human, with search, zoom and space for your own events, linked to the Hallways of Time museum.</p>
+            <p class="actions">
+              <a class="button primary" href="https://balo-97.github.io/hallways-of-time/">Open the map <span aria-hidden="true">↗</span></a>
+              <a class="button" href="https://github.com/Balo-97/hallways-of-time">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <aside class="also" aria-labelledby="also-title">
+          <h3 id="also-title">Also on GitHub</h3>
+          <div>
+            <p><a href="https://github.com/Balo-97/sensor-fusion-data-toolkit"><strong>Sensor Fusion Data Toolkit</strong></a>: Python tools that download public driving datasets, pull out camera, LiDAR, radar and calibration data, and export traceable inputs for research on how errors propagate through sensor fusion.</p>
+            <p><a href="https://github.com/Balo-97?tab=repositories">All repositories <span aria-hidden="true">→</span></a></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="about-title">About</h2>
+        </header>
+        <div class="about-grid">
+          <div class="prose">
+            <p class="intro">I'm a PhD candidate and researcher in Industrial and Environmental Systems Engineering at UNC Charlotte, studying sensor-fusion errors in autonomous vehicles and how to build digital twins.</p>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>Based in</dt>
+              <dd>Charlotte, NC</dd>
+            </div>
+            <div>
+              <dt>Currently</dt>
+              <dd>PhD candidate and researcher at UNC Charlotte</dd>
+            </div>
+            <div>
+              <dt>Interests</dt>
+              <dd>Autonomous vehicles and sensor fusion, digital twins, optimization for renewable energy and transportation, machine learning</dd>
+            </div>
+            <div>
+              <dt>Elsewhere</dt>
+              <dd><a href="https://www.linkedin.com/in/omer-rehman-b6834a331/">LinkedIn</a> · <a href="https://github.com/Balo-97">GitHub</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cv" aria-labelledby="cv-title">
+      <div class="wrap cv-band">
+        <h2 id="cv-title">Curriculum vitae</h2>
+        <a class="button primary" href="cv.html">Read my CV <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span data-year>2026</span> Omer Rehman</p>
+      <p><a href="https://www.linkedin.com/in/omer-rehman-b6834a331/">LinkedIn</a> · <a href="https://github.com/Balo-97">GitHub</a> · <a href="#top">Back to top <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>
